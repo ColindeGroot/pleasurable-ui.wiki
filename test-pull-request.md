@@ -1,10 +1,8 @@
 # How Has This Been Tested?
- ## User test
+## User test
 
 
- ## Accessibility test
-
-
+## Accessibility test
 ### Lighthouse 
 
 ![Image](https://github.com/user-attachments/assets/260c00a4-e4b3-461d-8642-d16144499385)
