@@ -11,9 +11,10 @@
 
 Tijdens een Lighthouse test op het gebied van toegangkelijkheid gaf Lighthouse aan dat dit contrast ratio van de knop niet voldoet aan de WCAG richtlijnen.
 
-Dit ga ik aanpassen. Ik heb met behulp van de Stark plugin in Figma een alternatieve kleur gevonden die voldoet aan deze richtlijnen.
+Ik heb met behulp van de Stark plugin in Figma een alternatieve kleur gevonden die voldoet aan deze richtlijnen.
 
 ![Image](https://github.com/user-attachments/assets/9ad62245-c117-493e-85c4-9bd7ce99071a)
+
 
 #### Schermlezer:
 
@@ -27,7 +28,7 @@ Verder bij de social media icons spreekt hij alleen de naam van het social media
 
 Hier kwam ik geen problemen tegen, alle buttons en links zijn te bereiken door te tabben, de volgorde klopt, en de focus states zijn duidelijk te zien.
 
-
+Al deze wijzigingen heb ik doorgevoerd in https://github.com/ColindeGroot/pleasurable-ui/commit/0b25b64de8820dfec127e1efcb634f676ae5038b
  ### Performance test
 
 Ik heb een performance Audit uitgevoerd op deze nieuwe homepagina
